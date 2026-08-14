@@ -1,0 +1,16 @@
+services:
+  db:
+    image: ankane/pgvector:latest
+    container_name: brandmind-ai-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: brandmind
+      POSTGRES_PASSWORD: brandmind_local_dev
+      POSTGRES_DB: brandmind_ai
+    ports:
+      - "5433:5432"
+    volumes:
+      - brandmind_pgdata:/var/lib/postgresql/data
+
+volumes:
+  brandmind_pgdata:

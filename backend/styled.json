@@ -1,0 +1,46 @@
+[
+  {
+    "platform": "twitter",
+    "original_draft": "Most productivity systems fail because they assume you're a robot with consistent energy every day.\n\nThe fix: Build task tiers. Small \"must do\" list for low days, stretch goals for high days.\n\nStop punishing yourself for being human.\n\n#productivity #burnout",
+    "styled_post": "productivity systems fail because they're designed for robots who wake up at 100% battery every single day.\n\nreality check: some days you're a functional human, some days you're a potato with anxiety. plan for both.\n\nthe only system that works: tiny \"survival mode\" list for potato days, ambitious list for the rare days your brain cooperates.\n\nwe're not broken, the systems are.",
+    "style_references": [
+      {
+        "id": 1,
+        "platform": "twitter",
+        "distance": 0.464
+      },
+      {
+        "id": 3,
+        "platform": "linkedin",
+        "distance": 0.746
+      },
+      {
+        "id": 2,
+        "platform": "twitter",
+        "distance": 0.771
+      }
+    ]
+  },
+  {
+    "platform": "linkedin",
+    "original_draft": "Most productivity advice is built on a lie.\n\nIt assumes you wake up with the same energy, focus, and willpower every single day.\n\nBut you don't. Some mornings you're sharp and motivated. Other days you're dragging yourself through brain fog and running on fumes.\n\nThe problem isn't you. It's that most systems treat your energy like a thermostat \u2014 something you can set and forget. In reality, it's more like weather. It changes based on sleep quality, stress levels, what happened yesterday, and a dozen other variables you can't fully control.\n\nSo when you build a productivity system around fixed daily targets \u2014 the same ambitious to-do list every morning \u2014 you're setting yourself up to fail on your low-energy days. And then you feel guilty about it, which makes the next day even harder.\n\nHere's what actually works: stop fighting the weather.\n\nInstead of one rigid daily plan, build a system with two tiers. A short list of \"must do\" tasks for low-energy days (the 2-3 things that actually move the needle). And a larger list of \"stretch\" tasks for when you're firing on all cylinders.\n\nEvery morning, you do a quick energy check-in. Then you match your task list to the day you're actually having, not the day you wish you were having.\n\nThis one shift changes everything. You stop punishing yourself for being human. You build momentum on low days instead of stalling out completely. And on high days, you have a clear path to make real progress.\n\nOver the course of a month, this approach produces more consistent output than any rigid morning routine or time-blocking system. Because it works with your natural rhythms instead of against them.\n\nThe goal isn't to optimize every single day. It's to build a system that keeps you moving forward even on your worst days.\n\nWhat does your current system assume about your energy levels? Are you designing for the best version of yourself, or the real one?",
+    "styled_post": "Most productivity advice assumes you wake up the same person every day.\n\nYou don't. Some mornings you're sharp. Other mornings you're running on fumes and spite.\n\nThe problem isn't you. It's that most systems treat your energy like it's fixed. In reality, it's weather. It changes based on sleep, stress, what happened yesterday, and a dozen other things you can't fully control.\n\nSo when you build a system around the same ambitious to-do list every morning, you're setting yourself up to fail on low-energy days. Then you feel guilty, which makes tomorrow even harder.\n\nHere's what actually works: stop fighting the weather.\n\nBuild two tiers. A short \"must do\" list for low-energy days - the 2-3 things that actually move the needle. And a larger \"stretch\" list for when you're firing on all cylinders.\n\nEvery morning, do a quick energy check-in. Then match your task list to the day you're actually having, not the day you wish you were having.\n\nThis one shift changes everything. You stop punishing yourself for being human. You build momentum on low days instead of stalling out. And on high days, you have a clear path to make real progress.\n\nOver a month, this produces more consistent output than any rigid morning routine. Because it works with your natural rhythms instead of against them.\n\nThe goal isn't to optimize every single day. It's to build a system that keeps you moving forward even on your worst days.\n\nWhat does your current system assume about your energy? Are you designing for the best version of yourself, or the real one?",
+    "style_references": [
+      {
+        "id": 1,
+        "platform": "twitter",
+        "distance": 0.5357
+      },
+      {
+        "id": 3,
+        "platform": "linkedin",
+        "distance": 0.8052
+      },
+      {
+        "id": 4,
+        "platform": "linkedin",
+        "distance": 0.8398
+      }
+    ]
+  }
+]

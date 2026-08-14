@@ -55,10 +55,36 @@ brandmind-ai/
 
 - [x] Repo scaffold
 - [x] Repurposing engine (local + Lambda-ready), calling Claude via Bedrock
-- [ ] Style-matching / RAG layer
+- [x] Style-matching / RAG layer (pgvector + Titan embeddings + Claude rewrite)
 - [ ] Calendar generator
 - [ ] Frontend
 - [ ] Visual generator (optional)
+
+## Style-matching (RAG) layer
+
+Retrieves your most similar past posts by embedding similarity, then has
+Claude rewrite a repurposed draft in your voice using those as few-shot
+examples.
+
+1. Start a local Postgres+pgvector instance:
+   ```bash
+   cd backend
+   docker compose up -d
+   ```
+2. Seed it with the sample past posts (or your own, once you swap in
+   `sample_past_posts.json`):
+   ```bash
+   python src/seed_past_posts.py
+   ```
+3. Generate drafts, then style-match them:
+   ```bash
+   python src/repurpose.py --input sample_input.txt --platforms twitter,linkedin --out drafts.json
+   python src/style_match.py --drafts-json drafts.json --out styled.json
+   ```
+
+`styled.json` will contain the rewritten posts plus which past posts were
+used as style references (and their similarity distance) - useful for
+sanity-checking that retrieval is actually pulling relevant examples.
 
 ## Local setup
 

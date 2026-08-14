@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "platform": "twitter",
+    "text": "unpopular opinion: most 'productivity hacks' are just procrastination with extra steps. the only system that's ever worked for me is doing the annoying task first, before my brain wakes up enough to talk me out of it."
+  },
+  {
+    "id": 2,
+    "platform": "twitter",
+    "text": "spent 3 hours debugging today. the bug was a typo. we don't grow, we just accumulate new ways to embarrass ourselves."
+  },
+  {
+    "id": 3,
+    "platform": "linkedin",
+    "text": "A lesson I keep re-learning: the best engineers I've worked with aren't the ones who never get stuck. They're the ones who ask for help fast instead of quietly burning 6 hours on something a 5-minute Slack message could've fixed.\n\nEgo is expensive. Time is more expensive.\n\nIf you're early in your career and reading this - the senior folks around you would much rather answer a quick question than watch you struggle in silence."
+  },
+  {
+    "id": 4,
+    "platform": "linkedin",
+    "text": "Hot take: most 'move fast and break things' cultures actually move slow, because nobody trusts the code well enough to ship confidently.\n\nGuardrails aren't the opposite of speed. Bad guardrails are. Good tests, good CI, good rollback plans - these are what let a team actually move fast, because nobody's afraid to push the button.\n\nSlow and careful isn't the alternative to fast. It's usually a symptom of not having built the fast path yet."
+  },
+  {
+    "id": 5,
+    "platform": "instagram",
+    "text": "day 47 of pretending my plants and I have a mutual understanding about watering schedules 🌱 (i do not water on schedule. the plants have made peace with this.)"
+  },
+  {
+    "id": 6,
+    "platform": "twitter",
+    "text": "the real MVP of any project is whoever writes the README before anyone asks them to."
+  }
+]
