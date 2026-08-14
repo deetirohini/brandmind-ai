@@ -56,7 +56,7 @@ brandmind-ai/
 - [x] Repo scaffold
 - [x] Repurposing engine (local + Lambda-ready), calling Claude via Bedrock
 - [x] Style-matching / RAG layer (pgvector + Titan embeddings + Claude rewrite)
-- [ ] Calendar generator
+- [x] Calendar generator (JSON + HTML preview)
 - [ ] Frontend
 - [ ] Visual generator (optional)
 
@@ -85,6 +85,24 @@ examples.
 `styled.json` will contain the rewritten posts plus which past posts were
 used as style references (and their similarity distance) - useful for
 sanity-checking that retrieval is actually pulling relevant examples.
+
+## Calendar generator
+
+Takes styled posts and schedules them across dates, spaced evenly according
+to a posts/week cadence, then outputs both a JSON schedule and a
+standalone HTML preview (card grid, one card per post, color-coded by
+platform).
+
+```bash
+python src/calendar_generator.py --styled-json styled.json --start-date 2026-08-17 --posts-per-week 3
+```
+
+This writes `calendar.json` and `calendar.html` — open `calendar.html`
+directly in a browser to see the result. Flags:
+
+- `--start-date` - defaults to today if omitted
+- `--posts-per-week` - defaults to 3
+- `--out-json` / `--out-html` - output paths, default `calendar.json` / `calendar.html`
 
 ## Local setup
 
