@@ -57,7 +57,8 @@ brandmind-ai/
 - [x] Repurposing engine (local + Lambda-ready), calling Claude via Bedrock
 - [x] Style-matching / RAG layer (pgvector + Titan embeddings + Claude rewrite)
 - [x] Calendar generator (JSON + HTML preview)
-- [ ] Frontend
+- [x] FastAPI backend (wraps the full pipeline as one HTTP endpoint)
+- [x] React + Tailwind frontend
 - [ ] Visual generator (optional)
 
 ## Style-matching (RAG) layer
@@ -103,6 +104,30 @@ directly in a browser to see the result. Flags:
 - `--start-date` - defaults to today if omitted
 - `--posts-per-week` - defaults to 3
 - `--out-json` / `--out-html` - output paths, default `calendar.json` / `calendar.html`
+
+## Full app (FastAPI + React)
+
+The frontend calls a small FastAPI backend that wraps the full pipeline
+(repurpose -> style-match -> calendar) behind a single endpoint, so the
+whole thing runs live from a form in the browser.
+
+**1. Start the backend** (from `backend/`, venv active, Postgres running via
+`docker compose up -d`):
+```bash
+uvicorn api.main:app --reload --port 8000
+```
+This serves the API at `http://localhost:8000` (health check at `/health`).
+
+**2. Start the frontend** (from `frontend/`):
+```bash
+npm install
+cp .env.example .env    # only needed if your backend isn't on localhost:8000
+npm run dev
+```
+Open `http://localhost:5173`. Paste in source content, pick platforms and a
+cadence, and hit "Generate content calendar" - it calls the backend live,
+which runs the real pipeline (Bedrock calls included) and returns a
+scheduled calendar rendered as cards in the browser.
 
 ## Local setup
 
